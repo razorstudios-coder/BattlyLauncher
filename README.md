@@ -1,2 +1,2 @@
-# BattlyLauncher
+# Battly Launcher
 
